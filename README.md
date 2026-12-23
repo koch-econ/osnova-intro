@@ -21,7 +21,7 @@ graph TD
     
     %% Branch: Changes exist
     B -- Yes --> C[git add .]
-    C --> D[git commit -m "message"]
+    C --> D[git commit -m ''message'']
     D --> E[git pull origin main<br/>--rebase]
     E --> F{Conflicts during rebase?}
     
@@ -40,7 +40,7 @@ graph TD
     N --> O[Develop new functionality]
     O --> P{Task completed?}
     P -- No --> O
-    P -- Yes --> Q[git add . && git commit -m "feat: task description"]
+    P -- Yes --> Q[git add . && git commit -m ''feat: task description'']
     Q --> R[git push origin feature/new-task]
     
     %% Common final steps
